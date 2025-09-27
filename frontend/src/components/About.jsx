@@ -9,22 +9,22 @@ const About = () => {
 
   const highlights = [
     {
-      icon: <Award className="w-6 h-6 text-blue-500" />,
+      icon: <Award className="w-6 h-6 text-amber-600" />,
       title: "9+ Years Experience",
       description: "Proven track record in IT Service Management across enterprise environments"
     },
     {
-      icon: <Target className="w-6 h-6 text-green-500" />,
+      icon: <Target className="w-6 h-6 text-amber-600" />,
       title: "99.5% SLA Compliance",
       description: "Consistently exceeding service level agreements and customer expectations"
     },
     {
-      icon: <Users className="w-6 h-6 text-purple-500" />,
+      icon: <Users className="w-6 h-6 text-amber-600" />,
       title: "Team Leadership",
       description: "Successfully led and mentored teams of 10-15 technical professionals"
     },
     {
-      icon: <TrendingUp className="w-6 h-6 text-orange-500" />,
+      icon: <TrendingUp className="w-6 h-6 text-amber-600" />,
       title: "Process Innovation",
       description: "Implemented automation solutions reducing manual effort by 60%"
     }
