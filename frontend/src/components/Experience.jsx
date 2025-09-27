@@ -37,7 +37,7 @@ const Experience = () => {
 
                   {/* Content Card */}
                   <div className={`ml-16 lg:ml-0 lg:w-1/2 ${index % 2 === 0 ? 'lg:pr-12' : 'lg:pl-12'}`}>
-                    <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 border-l-4 border-l-blue-500">
+                    <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 border-l-4 border-l-amber-600">
                       <CardHeader>
                         <div className="flex flex-wrap items-start justify-between gap-4">
                           <div className="flex-1">
