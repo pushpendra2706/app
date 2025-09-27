@@ -162,10 +162,10 @@ const Contact = () => {
               </div>
 
               {/* Availability */}
-              <Card className="bg-green-50 border-green-200">
+              <Card className="bg-amber-50 border-amber-200">
                 <CardContent className="p-6">
                   <div className="flex items-center space-x-3">
-                    <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
+                    <div className="w-3 h-3 bg-amber-500 rounded-full animate-pulse"></div>
                     <div>
                       <h4 className="font-semibold text-slate-900">Available for Opportunities</h4>
                       <p className="text-sm text-slate-700">
