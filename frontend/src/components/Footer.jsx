@@ -121,7 +121,7 @@ const Footer = () => {
             <h4 className="text-lg font-semibold text-white">Get In Touch</h4>
             <div className="space-y-4">
               <div className="flex items-start space-x-3">
-                <Mail className="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+                <Mail className="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-slate-400 text-sm mb-1">Email</p>
                   <a 
