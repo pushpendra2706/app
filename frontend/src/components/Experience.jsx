@@ -25,7 +25,7 @@ const Experience = () => {
           {/* Timeline */}
           <div className="relative">
             {/* Vertical Line */}
-            <div className="absolute left-4 lg:left-1/2 lg:transform lg:-translate-x-1/2 h-full w-0.5 bg-gradient-to-b from-blue-500 via-purple-500 to-green-500"></div>
+            <div className="absolute left-4 lg:left-1/2 lg:transform lg:-translate-x-1/2 h-full w-0.5 bg-gradient-to-b from-amber-600 via-amber-700 to-amber-800"></div>
 
             <div className="space-y-12">
               {workExperience.map((job, index) => (
