@@ -61,7 +61,7 @@ const Experience = () => {
                               )}
                             </div>
                           </div>
-                          <Badge variant="secondary" className="bg-blue-100 text-blue-800">
+                          <Badge variant="secondary" className="bg-amber-100 text-amber-900">
                             {index === 0 ? 'Current' : 'Previous'}
                           </Badge>
                         </div>
