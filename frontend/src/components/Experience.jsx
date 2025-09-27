@@ -71,7 +71,7 @@ const Experience = () => {
                         {/* Key Responsibilities */}
                         <div>
                           <h4 className="font-semibold text-slate-900 mb-3 flex items-center">
-                            <div className="w-1 h-5 bg-blue-500 rounded-full mr-2"></div>
+                            <div className="w-1 h-5 bg-amber-600 rounded-full mr-2"></div>
                             Key Responsibilities
                           </h4>
                           <ul className="space-y-2">
