@@ -139,7 +139,7 @@ const Footer = () => {
                   <p className="text-slate-400 text-sm mb-1">Phone</p>
                   <a 
                     href={`tel:${personalInfo.phone}`}
-                    className="text-white hover:text-green-400 transition-colors"
+                    className="text-white hover:text-amber-400 transition-colors"
                   >
                     {personalInfo.phone}
                   </a>
