@@ -79,7 +79,7 @@ const About = () => {
                     <Badge 
                       key={index} 
                       variant="secondary" 
-                      className="bg-blue-100 text-blue-800 hover:bg-blue-200 transition-colors"
+                      className="bg-amber-100 text-amber-900 hover:bg-amber-200 transition-colors"
                     >
                       {skill}
                     </Badge>
