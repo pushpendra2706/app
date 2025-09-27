@@ -109,7 +109,7 @@ const Experience = () => {
           </div>
 
           {/* Career Progression Summary */}
-          <div className="mt-16 bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl p-8">
+          <div className="mt-16 bg-gradient-to-r from-amber-50 to-amber-100 rounded-2xl p-8">
             <h3 className="text-2xl font-bold text-slate-900 mb-6 text-center">
               Career Progression Highlights
             </h3>
