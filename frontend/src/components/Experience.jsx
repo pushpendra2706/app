@@ -115,19 +115,19 @@ const Experience = () => {
             </h3>
             <div className="grid md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">9+</div>
+                <div className="text-3xl font-bold text-amber-700 mb-2">9+</div>
                 <div className="text-slate-700 text-sm font-medium">Years Experience</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-600 mb-2">500+</div>
+                <div className="text-3xl font-bold text-amber-700 mb-2">500+</div>
                 <div className="text-slate-700 text-sm font-medium">Incidents Managed</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-600 mb-2">15+</div>
+                <div className="text-3xl font-bold text-amber-700 mb-2">15+</div>
                 <div className="text-slate-700 text-sm font-medium">Team Members Led</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-orange-600 mb-2">99.5%</div>
+                <div className="text-3xl font-bold text-amber-700 mb-2">99.5%</div>
                 <div className="text-slate-700 text-sm font-medium">SLA Compliance</div>
               </div>
             </div>
