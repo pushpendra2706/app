@@ -130,7 +130,7 @@ const Header = () => {
               <div className="pt-2 border-t border-slate-200">
                 <Button
                   onClick={() => scrollToSection('contact')}
-                  className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium"
+                  className="w-full bg-amber-600 hover:bg-amber-700 text-white font-medium"
                 >
                   Hire Me
                 </Button>
