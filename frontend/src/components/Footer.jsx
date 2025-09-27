@@ -197,8 +197,8 @@ const Footer = () => {
 
       {/* Decorative Elements */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-0 left-0 w-32 h-32 bg-gradient-to-br from-blue-600/10 to-transparent rounded-full"></div>
-        <div className="absolute bottom-0 right-0 w-40 h-40 bg-gradient-to-tl from-purple-600/10 to-transparent rounded-full"></div>
+        <div className="absolute top-0 left-0 w-32 h-32 bg-gradient-to-br from-amber-600/10 to-transparent rounded-full"></div>
+        <div className="absolute bottom-0 right-0 w-40 h-40 bg-gradient-to-tl from-amber-600/10 to-transparent rounded-full"></div>
       </div>
     </footer>
   );
