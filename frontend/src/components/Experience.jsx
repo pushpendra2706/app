@@ -93,7 +93,7 @@ const Experience = () => {
                             </h4>
                             <div className="space-y-2">
                               {job.achievements.map((achievement, idx) => (
-                                <div key={idx} className="bg-orange-50 border-l-3 border-l-orange-400 p-3 rounded-r">
+                                <div key={idx} className="bg-amber-50 border-l-3 border-l-amber-600 p-3 rounded-r">
                                   <span className="text-slate-700 text-sm font-medium">{achievement}</span>
                                 </div>
                               ))}
