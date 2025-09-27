@@ -58,15 +58,15 @@ const Hero = () => {
           {/* Contact Info */}
           <div className="flex flex-wrap justify-center lg:justify-start gap-6 mb-10 text-sm text-slate-400">
             <div className="flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-blue-400" />
+              <MapPin className="w-4 h-4 text-amber-400" />
               <span>{personalInfo.location}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Mail className="w-4 h-4 text-blue-400" />
+              <Mail className="w-4 h-4 text-amber-400" />
               <span>{personalInfo.email}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Phone className="w-4 h-4 text-blue-400" />
+              <Phone className="w-4 h-4 text-amber-400" />
               <span>{personalInfo.phone}</span>
             </div>
           </div>
