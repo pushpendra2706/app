@@ -70,8 +70,8 @@ const Header = () => {
                 onClick={() => scrollToSection(item.id)}
                 className={`flex items-center space-x-2 px-3 py-2 rounded-lg font-medium transition-all duration-200 hover:scale-105 ${
                   isScrolled
-                    ? 'text-slate-700 hover:text-blue-600 hover:bg-blue-50'
-                    : 'text-white hover:text-blue-300 hover:bg-white/10'
+                    ? 'text-slate-700 hover:text-amber-700 hover:bg-amber-50'
+                    : 'text-white hover:text-amber-300 hover:bg-white/10'
                 }`}
               >
                 {item.icon}
