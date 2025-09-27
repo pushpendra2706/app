@@ -147,7 +147,7 @@ const Footer = () => {
               </div>
 
               <div className="flex items-start space-x-3">
-                <MapPin className="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+                <MapPin className="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-slate-400 text-sm mb-1">Location</p>
                   <span className="text-white">{personalInfo.location}</span>
