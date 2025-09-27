@@ -125,7 +125,7 @@ const Projects = () => {
               <h3 className="text-2xl lg:text-3xl font-bold mb-4">
                 Overall Project Impact
               </h3>
-              <p className="text-blue-100 max-w-2xl mx-auto">
+              <p className="text-slate-300 max-w-2xl mx-auto">
                 Transforming IT operations through innovative automation and process improvements
               </p>
             </div>
