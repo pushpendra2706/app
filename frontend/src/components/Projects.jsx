@@ -103,7 +103,7 @@ const Projects = () => {
                   {/* Action Buttons */}
                   <div className="pt-4 border-t border-slate-100">
                     <div className="flex space-x-3">
-                      <button className="flex-1 flex items-center justify-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm font-medium">
+                      <button className="flex-1 flex items-center justify-center px-4 py-2 bg-amber-600 text-white rounded-lg hover:bg-amber-700 transition-colors text-sm font-medium">
                         <ExternalLink className="w-4 h-4 mr-2" />
                         View Details
                       </button>
