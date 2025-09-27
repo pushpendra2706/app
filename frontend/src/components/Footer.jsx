@@ -156,10 +156,10 @@ const Footer = () => {
             </div>
 
             {/* Availability Status */}
-            <div className="bg-green-900/30 border border-green-700/50 rounded-lg p-4">
+            <div className="bg-amber-900/30 border border-amber-700/50 rounded-lg p-4">
               <div className="flex items-center space-x-2 mb-2">
-                <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
-                <span className="text-green-400 font-medium text-sm">Available for Work</span>
+                <div className="w-2 h-2 bg-amber-400 rounded-full animate-pulse"></div>
+                <span className="text-amber-400 font-medium text-sm">Available for Work</span>
               </div>
               <p className="text-slate-400 text-xs">
                 Open to new opportunities and consulting projects
