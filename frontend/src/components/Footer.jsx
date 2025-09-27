@@ -65,7 +65,7 @@ const Footer = () => {
             <div className="flex space-x-4">
               <a
                 href="#"
-                className="flex items-center justify-center w-10 h-10 bg-slate-800 hover:bg-blue-600 rounded-lg transition-colors"
+                className="flex items-center justify-center w-10 h-10 bg-slate-800 hover:bg-amber-600 rounded-lg transition-colors"
                 aria-label="LinkedIn"
               >
                 <Linkedin className="w-5 h-5" />
