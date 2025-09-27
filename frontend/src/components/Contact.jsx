@@ -106,7 +106,7 @@ const Contact = () => {
               {/* Contact Methods */}
               <div className="space-y-6">
                 {contactMethods.map((method, index) => (
-                  <Card key={index} className="border-l-4 border-l-blue-500 shadow-sm hover:shadow-md transition-shadow">
+                  <Card key={index} className="border-l-4 border-l-amber-600 shadow-sm hover:shadow-md transition-shadow">
                     <CardContent className="p-6">
                       <div className="flex items-center space-x-4">
                         <div className="flex-shrink-0">
