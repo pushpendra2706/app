@@ -91,7 +91,7 @@ const About = () => {
             {/* Right Column - Highlights */}
             <div className="space-y-6">
               {highlights.map((highlight, index) => (
-                <Card key={index} className="border-l-4 border-l-blue-500 shadow-md hover:shadow-lg transition-shadow duration-300">
+                <Card key={index} className="border-l-4 border-l-amber-600 shadow-md hover:shadow-lg transition-shadow duration-300">
                   <CardContent className="p-6">
                     <div className="flex items-start space-x-4">
                       <div className="flex-shrink-0">
