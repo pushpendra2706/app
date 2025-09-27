@@ -257,7 +257,7 @@ const Contact = () => {
                   <Button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 font-medium"
+                    className="w-full bg-amber-600 hover:bg-amber-700 text-white py-3 font-medium"
                   >
                     {isSubmitting ? (
                       <div className="flex items-center justify-center">
