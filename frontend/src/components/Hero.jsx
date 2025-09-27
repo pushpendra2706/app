@@ -40,7 +40,7 @@ const Hero = () => {
           {/* Main Heading */}
           <h1 className="text-5xl lg:text-7xl font-bold mb-6 leading-tight">
             <span className="block text-white">{personalInfo.name}</span>
-            <span className="block bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mt-2">
+            <span className="block bg-gradient-to-r from-amber-400 to-amber-500 bg-clip-text text-transparent mt-2">
               Technical Leader
             </span>
           </h1>
