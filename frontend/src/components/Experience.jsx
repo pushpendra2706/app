@@ -88,7 +88,7 @@ const Experience = () => {
                         {job.achievements && job.achievements.length > 0 && (
                           <div>
                             <h4 className="font-semibold text-slate-900 mb-3 flex items-center">
-                              <Trophy className="w-4 h-4 text-orange-500 mr-2" />
+                              <Trophy className="w-4 h-4 text-amber-600 mr-2" />
                               Key Achievements
                             </h4>
                             <div className="space-y-2">
