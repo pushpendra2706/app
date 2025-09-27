@@ -121,7 +121,7 @@ const About = () => {
               {/* ITSM Tools */}
               <div>
                 <h4 className="text-lg font-semibold text-slate-900 mb-4 flex items-center">
-                  <div className="w-2 h-6 bg-blue-500 rounded-full mr-3"></div>
+                  <div className="w-2 h-6 bg-amber-600 rounded-full mr-3"></div>
                   ITSM Platforms
                 </h4>
                 <div className="space-y-2">
