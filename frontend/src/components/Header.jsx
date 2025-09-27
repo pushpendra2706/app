@@ -86,7 +86,7 @@ const Header = () => {
               onClick={() => scrollToSection('contact')}
               className={`px-6 py-2 font-medium transition-all duration-200 hover:scale-105 ${
                 isScrolled
-                  ? 'bg-blue-600 hover:bg-blue-700 text-white'
+                  ? 'bg-amber-600 hover:bg-amber-700 text-white'
                   : 'bg-white text-slate-900 hover:bg-slate-100'
               }`}
             >
