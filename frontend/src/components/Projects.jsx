@@ -93,7 +93,7 @@ const Projects = () => {
                     <div className="space-y-2">
                       {project.achievements.map((achievement, index) => (
                         <div key={index} className="flex items-start space-x-2">
-                          <div className="w-1.5 h-1.5 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                          <div className="w-1.5 h-1.5 bg-amber-600 rounded-full mt-2 flex-shrink-0"></div>
                           <span className="text-sm text-slate-700 leading-relaxed">{achievement}</span>
                         </div>
                       ))}
