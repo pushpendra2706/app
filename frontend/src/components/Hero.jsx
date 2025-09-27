@@ -31,8 +31,8 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center lg:text-left">
           {/* Status Badge */}
           <div className="mb-6 flex justify-center lg:justify-start">
-            <Badge variant="secondary" className="px-4 py-2 bg-green-500/10 border-green-500/20 text-green-400">
-              <div className="w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></div>
+            <Badge variant="secondary" className="px-4 py-2 bg-amber-500/10 border-amber-500/20 text-amber-400">
+              <div className="w-2 h-2 bg-amber-400 rounded-full mr-2 animate-pulse"></div>
               Available for New Opportunities
             </Badge>
           </div>
