@@ -122,7 +122,7 @@ const Contact = () => {
                           {method.action ? (
                             <a 
                               href={method.action}
-                              className="text-blue-600 hover:text-blue-700 font-medium"
+                              className="text-amber-700 hover:text-amber-800 font-medium"
                             >
                               {method.value}
                             </a>
