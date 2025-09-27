@@ -31,8 +31,8 @@ const Experience = () => {
               {workExperience.map((job, index) => (
                 <div key={job.id} className={`relative ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} flex flex-col lg:flex items-center`}>
                   {/* Timeline Dot */}
-                  <div className="absolute left-4 lg:left-1/2 lg:transform lg:-translate-x-1/2 w-8 h-8 bg-white border-4 border-blue-500 rounded-full z-10 flex items-center justify-center">
-                    <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
+                  <div className="absolute left-4 lg:left-1/2 lg:transform lg:-translate-x-1/2 w-8 h-8 bg-white border-4 border-amber-600 rounded-full z-10 flex items-center justify-center">
+                    <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
                   </div>
 
                   {/* Content Card */}
