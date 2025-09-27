@@ -80,7 +80,7 @@ const Projects = () => {
                     <h4 className="text-sm font-semibold text-slate-900 mb-3">Technologies Used</h4>
                     <div className="flex flex-wrap gap-2">
                       {project.technologies.map((tech, index) => (
-                        <Badge key={index} variant="outline" className="text-xs bg-blue-50 text-blue-700 border-blue-200">
+                        <Badge key={index} variant="outline" className="text-xs bg-amber-50 text-amber-800 border-amber-200">
                           {tech}
                         </Badge>
                       ))}
