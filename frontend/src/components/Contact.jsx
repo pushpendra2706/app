@@ -146,7 +146,7 @@ const Contact = () => {
                 <div className="flex space-x-4">
                   <a
                     href="#"
-                    className="flex items-center justify-center w-12 h-12 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+                    className="flex items-center justify-center w-12 h-12 bg-amber-600 text-white rounded-lg hover:bg-amber-700 transition-colors"
                     aria-label="LinkedIn"
                   >
                     <Linkedin className="w-6 h-6" />
