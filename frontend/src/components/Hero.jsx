@@ -81,7 +81,7 @@ const Hero = () => {
             <Button 
               onClick={handleContactClick}
               size="lg" 
-              className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105"
+              className="bg-amber-600 hover:bg-amber-700 text-slate-900 px-8 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105"
             >
               Get In Touch
             </Button>
@@ -89,7 +89,7 @@ const Hero = () => {
               onClick={handleDownloadCV}
               variant="outline" 
               size="lg" 
-              className="border-slate-600 text-slate-300 hover:bg-slate-800 px-8 py-3 rounded-lg font-medium transition-all duration-300"
+              className="border-slate-600 text-slate-300 hover:bg-slate-800 hover:border-amber-500 px-8 py-3 rounded-lg font-medium transition-all duration-300"
             >
               <Download className="w-4 h-4 mr-2" />
               Download CV
