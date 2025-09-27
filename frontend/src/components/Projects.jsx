@@ -10,13 +10,13 @@ const Projects = () => {
   const getProjectIcon = (type) => {
     switch (type) {
       case 'Internal Tool':
-        return <Zap className="w-6 h-6 text-blue-500" />;
+        return <Zap className="w-6 h-6 text-amber-600" />;
       case 'Process Automation':
-        return <Workflow className="w-6 h-6 text-green-500" />;
+        return <Workflow className="w-6 h-6 text-amber-600" />;
       case 'Process Improvement':
-        return <TrendingUp className="w-6 h-6 text-purple-500" />;
+        return <TrendingUp className="w-6 h-6 text-amber-600" />;
       default:
-        return <Zap className="w-6 h-6 text-blue-500" />;
+        return <Zap className="w-6 h-6 text-amber-600" />;
     }
   };
 
