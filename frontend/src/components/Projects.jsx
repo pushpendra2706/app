@@ -120,7 +120,7 @@ const Projects = () => {
           </div>
 
           {/* Impact Summary */}
-          <div className="mt-16 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-white">
+          <div className="mt-16 bg-gradient-to-r from-slate-800 to-slate-900 rounded-2xl p-8 text-white">
             <div className="text-center mb-8">
               <h3 className="text-2xl lg:text-3xl font-bold mb-4">
                 Overall Project Impact
