@@ -126,7 +126,7 @@ const Footer = () => {
                   <p className="text-slate-400 text-sm mb-1">Email</p>
                   <a 
                     href={`mailto:${personalInfo.email}`}
-                    className="text-white hover:text-blue-400 transition-colors break-all"
+                    className="text-white hover:text-amber-400 transition-colors break-all"
                   >
                     {personalInfo.email}
                   </a>
