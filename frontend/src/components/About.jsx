@@ -129,7 +129,7 @@ const About = () => {
                     <div key={index} className="flex justify-between items-center">
                       <span className="text-slate-700">{tool}</span>
                       <div className="w-16 h-2 bg-slate-200 rounded-full">
-                        <div className="h-full bg-blue-500 rounded-full" style={{width: '85%'}}></div>
+                        <div className="h-full bg-amber-600 rounded-full" style={{width: '85%'}}></div>
                       </div>
                     </div>
                   ))}
