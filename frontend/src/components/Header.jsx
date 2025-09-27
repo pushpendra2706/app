@@ -119,7 +119,7 @@ const Header = () => {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="flex items-center space-x-3 w-full px-4 py-3 text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-lg font-medium transition-all duration-200"
+                  className="flex items-center space-x-3 w-full px-4 py-3 text-slate-700 hover:text-amber-700 hover:bg-amber-50 rounded-lg font-medium transition-all duration-200"
                 >
                   {item.icon}
                   <span>{item.label}</span>
