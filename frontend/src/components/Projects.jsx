@@ -133,19 +133,19 @@ const Projects = () => {
             <div className="grid md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl lg:text-4xl font-bold mb-2">60%</div>
-                <div className="text-blue-100 text-sm font-medium">Reduction in Manual Effort</div>
+                <div className="text-slate-300 text-sm font-medium">Reduction in Manual Effort</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl lg:text-4xl font-bold mb-2">40%</div>
-                <div className="text-blue-100 text-sm font-medium">Faster Issue Resolution</div>
+                <div className="text-slate-300 text-sm font-medium">Faster Issue Resolution</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl lg:text-4xl font-bold mb-2">55%</div>
-                <div className="text-blue-100 text-sm font-medium">Fewer Repeat Incidents</div>
+                <div className="text-slate-300 text-sm font-medium">Fewer Repeat Incidents</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl lg:text-4xl font-bold mb-2">99.2%</div>
-                <div className="text-blue-100 text-sm font-medium">SLA Compliance</div>
+                <div className="text-slate-300 text-sm font-medium">SLA Compliance</div>
               </div>
             </div>
           </div>
